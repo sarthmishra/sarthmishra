@@ -231,9 +231,6 @@ I regularly practice **Data Structures & Algorithms in Java** as part of my soft
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sarthmishra&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthmishra&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
