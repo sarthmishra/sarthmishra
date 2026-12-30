@@ -1,309 +1,106 @@
-<!-- ===================================================== -->
 
-<!--                    ANIMATED HEADER                    -->
-
-<!-- ===================================================== -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0B0F19,50:1B2A41,100:4CC9F0&text=Sarth%20Mishra&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20Developer%20•%20Java%20•%20Spring%20Boot%20•%20Building%20Real-World%20Software&descAlignY=55&descSize=20"/>
+<h1 align="center">Hi 👋, I'm Sarth Mishra</h1>
+<h3 align="center">Backend Developer | Java & Spring Boot | Open Source Contributor</h3>
 
 <p align="center">
-
-<a href="https://www.linkedin.com/in/sarth-mishra-76baa2224/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:mishrasarth2186@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/SarthMishra/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://github.com/sarthmishra">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <a href="https://github.com/sarthmishra">
+    <img src="https://komarev.com/ghpvc/?username=sarthmishra&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
+  </a>
 </p>
 
----
+## 👨‍💻 About Me
 
-<p align="center">
+- 🎓 B.Tech Computer Science and Engineering student, graduating in 2027.
+- 💻 Interested in building reliable, scalable, and maintainable backend systems.
+- 🌱 Currently exploring distributed systems, system design, and cloud-native development.
+- 🤝 Contributing to **Spring Security** and learning through real-world open-source development.
+- 🚀 Always curious about technology and building things that solve real problems.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4CC9F0&center=true&vCenter=true&width=750&lines=Backend+Developer;Java+%26+Spring+Boot;Spring+Security+%26+REST+APIs;DSA+%26+Problem+Solving;Building+Software+That+Scales"/>
+## 🛠️ Tech Stack
 
-</p>
-
----
-
-# 👋 About Me
-
-I'm **Sarth Mishra**, a Computer Science Engineering student focused on **Backend Development and Software Engineering**.
-
-I build applications using **Java, Spring Boot, Spring Security, REST APIs and databases**, while continuously strengthening my problem-solving skills through **Data Structures & Algorithms**.
-
-I enjoy understanding how software works beyond the UI — from designing APIs and implementing authentication to working with databases and structuring backend applications.
-
-> **Building reliable software. Learning the engineering behind it.**
-
----
-
-# 🚀 Current Focus
-
-* ☕ Building backend applications with **Java & Spring Boot**
-* 🔐 Learning **Spring Security, Authentication & Authorization**
-* 🌐 Designing and developing **REST APIs**
-* 🗄️ Working with **PostgreSQL, MySQL & MongoDB**
-* 🧠 Practicing **Data Structures & Algorithms in Java**
-* 🏗️ Learning **Backend Architecture & System Design**
-* 🎯 Preparing for **Software Engineer / Backend Developer roles**
-
----
-
-# 💻 Tech Stack
-
-## Languages
+**Languages**
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,c"/>
+  <img src="https://skillicons.dev/icons?i=java,python,go,sql" />
 </p>
 
-## Backend
+**Backend Development**
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express"/>
+  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
 </p>
 
-**Spring Boot • Spring Security • REST APIs • Maven**
-
-## Databases
+**Databases & Infrastructure**
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,kafka,git,github" />
 </p>
 
-## Frontend
+## 🚀 Featured Projects
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,html,css,javascript"/>
-</p>
+### 1. Distributed E-Commerce Platform
+A distributed backend system designed around reliable order processing and asynchronous communication.
 
-## Tools
+- Java, Spring Boot, PostgreSQL
+- Apache Kafka, Redis, Docker
+- Spring Security, Outbox Pattern, Saga Pattern
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman"/>
-</p>
+### 2. Notes App
+A secure REST API for managing user-owned notes.
 
----
+- Spring Boot, Spring Security, JWT
+- PostgreSQL, Spring Data JPA, Hibernate
+- Authentication, authorization, and CRUD operations
 
-# 🚀 Featured Projects
+### 3. OrbitWatch
+A satellite conjunction monitoring project for analysing potential close approaches between objects in low Earth orbit.
 
-## 📝 Notes App
+- Python, FastAPI, SGP4
+- KD-tree spatial indexing
+- Three.js
 
-A **Spring Boot backend application** focused on secure and user-specific note management.
+### 4. QuickVoice
+Exploring observability for voice AI agents and tracking application execution.
 
-### Key Features
+- OpenTelemetry
+- Langfuse
+- LiveKit Agents
 
-* 🔐 Spring Security authentication
-* 👤 Database-backed user accounts
-* 🔑 BCrypt password hashing
-* 📝 User-specific CRUD operations
-* 🔗 Entity relationships
-* 🌐 REST API architecture
-* 🗄️ Database persistence
+## 🌍 Open Source Contributions
 
-**Tech:** `Java` `Spring Boot` `Spring Security` `REST API`
+**Spring Security**
 
-[View Repository](https://github.com/sarthmishra/notesapp)
+- Working on internationalization support for `AccessDeniedException` messages.
+- Focused on backward compatibility and test coverage.
+- [View my Spring Security contribution](https://github.com/spring-projects/spring-security/pull/20427)
 
----
+## 📚 Currently Learning
 
-## 🔐 Spring Security Authentication API
+- Advanced Java and Spring Boot
+- Distributed systems and system design
+- Go and cloud-native backend development
+- Open-source contribution and collaborative software development
 
-A backend authentication system built using **Spring Boot, Spring Security and PostgreSQL**.
-
-The project focuses on understanding how authentication works inside a Spring Boot application rather than relying on in-memory users.
-
-### Key Features
-
-* 🔐 Spring Security authentication
-* 🗄️ PostgreSQL-backed user accounts
-* 🔑 BCrypt password hashing
-* 👤 Custom `UserDetailsService`
-* 🛡️ Authentication & authorization
-* 🌐 REST API architecture
-
-**Tech:** `Java` `Spring Boot` `Spring Security` `PostgreSQL`
-
-[View Repository](https://github.com/sarthmishra/spring_security_auth_api)
-
----
-
-## 🛒 E-Commerce Backend
-
-An **e-commerce backend application** built using Spring Boot and a structured layered architecture.
-
-### Architecture
-
-```text id="1f32wa"
-Controller
-    ↓
-Service
-    ↓
-Repository
-    ↓
-Database
-```
-
-### Key Concepts
-
-* 🌐 REST API development
-* 🏗️ Controller-Service-Repository architecture
-* ⚙️ Backend business logic
-* 🗄️ Database integration
-* ☕ Spring Boot application structure
-
-**Tech:** `Java` `Spring Boot` `REST API`
-
-[View Repository](https://github.com/sarthmishra/ecom-springboot)
-
----
-
-## 🛰️ OrbitWatcher
-
-A satellite monitoring and orbital intelligence project exploring **satellite tracking, orbital data processing and spatial computation**.
-
-### Highlights
-
-* 🛰️ Satellite tracking
-* 🌍 Orbital data processing
-* 📡 SGP4-based calculations
-* ⚡ Spatial computation
-* 📊 Satellite data analysis
-
-**Tech:** `Python` `SGP4` `Data Processing`
-
-[View Repository](https://github.com/sarthmishra/OrbitWatcher)
-
----
-
-## 🏞️ Safar Sathi
-
-A full-stack tourism platform focused on **Jharkhand travel and destination discovery**.
-
-### Key Features
-
-* 🗺️ Destination discovery
-* 🔐 User authentication
-* 🎟️ Booking functionality
-* 🎁 Rewards system
-* 🌐 Full-stack architecture
-
-**Tech:** `TypeScript` `Web Development` `Authentication`
-
-[View Repository](https://github.com/sarthmishra/safar-sathi)
-
----
-
-# 🧠 Data Structures & Algorithms
-
-I regularly practice **Data Structures & Algorithms in Java** as part of my software engineering preparation.
-
-### Topics
-
-`Arrays` • `Strings` • `Hashing` • `Binary Search` • `Linked Lists` • `Stacks` • `Queues` • `Sliding Window` • `Two Pointers` • `Trees` • `Recursion`
-
-<p>
-
-<a href="https://leetcode.com/u/SarthMishra/">
-<img src="https://img.shields.io/badge/LeetCode-Problem%20Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://github.com/sarthmishra/DSA-Java-Patterns">
-<img src="https://img.shields.io/badge/DSA-Java%20Patterns-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-# 📊 GitHub Analytics
+## 📊 GitHub Stats
 
 <p align="center">
-
-
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sarthmishra&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthmishra&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
+## 🤝 Connect With Me
 
-<img src="https://streak-stats.demolab.com?user=sarthmishra&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sarthmishra&theme=tokyo-night&hide_border=true&area=true"/>
-
-</p>
-
----
-
-# 🎯 What I'm Working Towards
-
-My current backend development roadmap:
-
-```text id="w6j86e"
-Java
-  ↓
-Spring Boot
-  ↓
-Spring Security
-  ↓
-REST APIs
-  ↓
-Databases
-  ↓
-Backend Architecture
-  ↓
-System Design
-```
-
-My goal is to become a strong **Software Engineer / Backend Developer** capable of designing secure, maintainable and scalable applications.
-
----
-
-# 🤝 Let's Connect
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/sarth-mishra-76baa2224/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:mishrasarth2186@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/u/SarthMishra/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://github.com/sarthmishra">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+<p>
+  <a href="https://www.linkedin.com/in/sarth-mishra-76baa2224/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/sarthmishra">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
 </p>
 
 ---
 
 <p align="center">
-
-### **"Build. Break. Debug. Learn. Repeat."**
-
+  <i>Building, learning, and improving — one commit at a time.</i>
 </p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0B0F19,50:1B2A41,100:4CC9F0"/>
